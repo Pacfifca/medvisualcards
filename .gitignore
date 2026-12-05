@@ -1,0 +1,16 @@
+node_modules/
+npm-debug.log*
+.env
+.env.*
+!.env.example
+dist/
+build/
+logs/
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+storage/*
+!storage/.gitkeep
+*.sql.backup
