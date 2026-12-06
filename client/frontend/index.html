@@ -4,20 +4,37 @@
     <link rel="stylesheet" href="./css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="./js/theme.js" defer></script>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
 <header class ="header">
     <nav class = "nav">
         <div class = "themes">
-            <img src="./materials/SUN_ICON.svg" alt = "sun_icon" class = "sun_icon">
-            <img src = "./materials/MOON_ICON.svg" alt = "moon_icon" class = "moon_icon">
+            <button class="theme-button" id="light-theme" aria-label="Светлая тема">
+                <img src="./materials/SUN_ICON.svg"
+                     alt="sun_icon"
+                     class="sun_icon"
+                     id = "sun-icon"
+                     >
+            </button>
+
+            <button class="theme-button" id="dark-theme" aria-label="Тёмная тема">
+                <img src="./materials/MOON_ICON.svg"
+                     alt="moon_icon"
+                     class="moon_icon"
+                     id = "moon-icon">
+        </div>
         </div>
     </nav>
 </header>
 <div class = "center">
     <div class ="field">
-        <img src ="./materials/DOCUMENT_ICONS.svg" alt = "docs_icon" class = "document-icon">
+        <img src ="./materials/DOCUMENT_ICONS.svg" 
+        alt = "docs_icon"
+        class = "document-icon"
+        id = "document-icon"
+        >
     </div>
     <p class ="center-title">Загрузите файл в поле выше для создания вашей визуальной памятки</p>
 </div>
