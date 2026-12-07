@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang = "ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="./js/theme.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class ="header">
+    <nav class = "nav">
+        <div class = "themes">
+            <button class="theme-button" id="light-theme" aria-label="Светлая тема">
+                <img src="./materials/SUN_ICON.svg"
+                     alt="sun_icon"
+                     class="sun_icon"
+                     id = "sun-icon"
+                     >
+            </button>
+            <button class="theme-button" id="dark-theme" aria-label="Тёмная тема">
+                <img src="./materials/MOON_ICON.svg"
+                     alt="moon_icon"
+                     class="moon_icon"
+                     id = "moon-icon">
+            </button>
+        </div>
+    </nav>
+</header>
+<div class = "auth-field">
+    <form class = "login-form">
+        <div class ="input-group">
+            <input
+                type = "text"
+                id = "login"
+                name = "login"
+                placeholder="Логин"
+                required
+            >
+        </div>
+        <div class = "input-group">
+            <input
+                type = "password"
+                id = "password"
+                name = "password"
+                placeholder="Пароль"
+                required
+            >
+        </div>
+        <button type = "submit" class = "login-button">
+            ВОЙТИ
+        </button>
+    </form>
+</div>
